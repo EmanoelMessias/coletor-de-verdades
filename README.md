@@ -2,6 +2,9 @@
 
 Aplicação mobile, extensão de um sistema cuja aplicação principal é Web. A versão mobile é reduzida e focada em operação de campo.
 
+## Contexto
+Projeto real desenvolvido em 2025 na disciplina Práticas Orientadas em Computação (POC) da UFS, que realiza projetos reais para a universidade, empresas ou interessados externos. Foi desenvolvido em equipe, com metodologias ágeis e Product Owner — inicialmente Edilayne Meneses Salgueiro e depois Débora Maria Coelho Nascimento (DCOMP/UFS) —, com trabalho desde a criação de casos de uso até o término do projeto.
+
 ## Problema
 Equipes em campo precisam consultar ativos e reportar incidentes em equipamentos de forma rápida, sem depender da aplicação Web completa.
 
